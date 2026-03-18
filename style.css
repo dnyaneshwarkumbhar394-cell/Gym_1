@@ -1,0 +1,148 @@
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color:white;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  flex-direction:column;
+  text-align:center;
+  padding:20px;
+}
+
+.hero h1{
+  font-size:32px;
+  font-weight:bold;
+}
+
+.hero p{
+  margin-top:10px;
+  opacity:0.7;
+}
+
+.button-1{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background:#38bdf8;
+  color:black;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.button-1:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 25px #38bdf8;
+}
+
+/* FEATURES */
+.features{
+  padding:60px 20px;
+  text-align:center;
+}
+
+.features h2{
+  margin-bottom:30px;
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background: rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:15px;
+  width:250px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px #38bdf8;
+}
+
+/* PRICING */
+.pricing{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.pricing h2{
+  margin-bottom:30px;
+}
+
+.price-container{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.price-card{
+  background: rgba(255,255,255,0.05);
+  padding:25px;
+  border-radius:15px;
+  width:250px;
+  transition:0.3s;
+}
+
+.price-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px #38bdf8;
+}
+
+/* SPECIAL CARDS */
+.pro{
+  border:2px solid #38bdf8;
+  background: rgba(56,189,248,0.15);
+}
+
+.premium{
+  border:2px solid #a855f7;
+  background: rgba(168,85,247,0.15);
+}
+
+.tag{
+  color:#38bdf8;
+  margin-bottom:10px;
+}
+
+.price{
+  font-size:24px;
+  margin:10px 0;
+}
+
+/* CTA */
+.cta{
+  text-align:center;
+  padding:60px 20px;
+}
+
+.cta h2{
+  margin-bottom:20px;
+}
+
+/* CONTACT */
+.contact{
+  text-align:center;
+  padding:40px;
+  opacity:0.8;
+}
